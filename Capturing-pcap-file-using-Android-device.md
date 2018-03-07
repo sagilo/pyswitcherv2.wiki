@@ -6,7 +6,7 @@ The script requires 4 parameters in order to function.
 * [Packet Capture](https://play.google.com/store/apps/details?id=app.greyshirts.sslcapture&hl=en) app
 * `pypcapfile` package for python (`pip install pypcapfile`)
 
-Once Packet Capture app installed, follow the instructions below:
+Once you got all of the above, **follow the instructions below**:
 
 1. Start the app, click the Play button with the '1' next to it.
 2. Write 'Switcher' and select the Switcher app.
