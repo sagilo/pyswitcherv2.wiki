@@ -1,6 +1,7 @@
 The script requires 4 parameters in order to function.  
 3 of them can be found in Switcher packets sent when controlling the device.
-You will need:
+
+**Requirements:**
 * Android device, connected to Switcher
 * [Packet Capture](https://play.google.com/store/apps/details?id=app.greyshirts.sslcapture&hl=en) app
 
