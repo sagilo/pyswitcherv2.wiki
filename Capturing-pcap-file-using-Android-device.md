@@ -4,6 +4,7 @@ The script requires 4 parameters in order to function.
 **Requirements:**
 * Android device, connected to Switcher
 * [Packet Capture](https://play.google.com/store/apps/details?id=app.greyshirts.sslcapture&hl=en) app
+* `pypcapfile` package for python (`pip install pypcapfile`)
 
 Once Packet Capture app installed, follow the instructions below:
 
