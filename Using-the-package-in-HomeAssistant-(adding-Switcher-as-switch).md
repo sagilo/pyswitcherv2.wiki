@@ -2,12 +2,14 @@ We will use '[command line switch](https://home-assistant.io/components/switch.c
 
 The script returns 1 is switcher is on, so we will need to reflect that:
 
-    switch:
+```
+switch:
   platform: command_line
   switches:
-    arest_pin_four:
-      command_on: "/usr/bin/curl -X GET http://192.168.1.10/digital/4/1"
-      command_off: "/usr/bin/curl -X GET http://192.168.1.10/digital/4/0"
-      command_state: "/usr/bin/curl -X GET http://192.168.1.10/digital/4"
+    switcher:
+      command_on: "switcher.py -m on"
+      command_off: "switcher.py -m off"
+      command_state: "switcher.py -m get_state"
       value_template: '{{ value == "1" }}'
-      friendly_name: Kitchen Lightswitch
+      friendly_name: Switcher
+```
