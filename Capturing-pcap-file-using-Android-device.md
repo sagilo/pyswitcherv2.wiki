@@ -15,7 +15,6 @@ The recording has now started (you can see the stop button on the app top bar)
 5. Click the last created item (most recent date and time)
 6. You should see a few sessions, look for a session with a few KB sent to port 9090:
 ![](https://github.com/sagilo/pyswitcherv2/blob/master/images/create_pcap_tutorial/select_session4.png?raw=true)
-
 To make sure you have the right session, look for 'ISRAEL' or something similar in the first or second packet
 7. Click the menu button and save as pcap file
 ![](https://github.com/sagilo/pyswitcherv2/blob/master/images/create_pcap_tutorial/save_pcap4.png)
