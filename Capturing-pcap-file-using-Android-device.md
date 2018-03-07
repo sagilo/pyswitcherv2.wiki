@@ -13,7 +13,7 @@ The recording has now started (you can see the stop button on the app top bar)
 4. Go back to Packet Capture app and click the stop button.
 5. Click the last created item (most recent date and time)
 6. You should see a few sessions, look for a session with a few KB:
-![](https://github.com/sagilo/pyswitcherv2/blob/master/images/create_pcap_tutorial/select_session2.png?raw=true)
+![](https://github.com/sagilo/pyswitcherv2/blob/master/images/create_pcap_tutorial/select_session3.png.png?raw=true)
 
 To make sure you have the right session, look for 'ISRAEL' or something similar in the first or second packet
 7. Click the menu button and save as pcap file
