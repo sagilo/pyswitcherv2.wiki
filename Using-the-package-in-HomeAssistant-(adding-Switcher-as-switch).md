@@ -12,13 +12,13 @@ Here is the switch configuration:
         friendly_name: Switcher
 ```
 
-Let's explain:
-`/srv/homeassistant/bin/python3` is the python path, I use virtual env to run HA so here I use the same path.  
-Then we have the path to the script (absolute path) 
-The script mode (`-m`)
-And the absolute path of `credentials.json`, since we can't know for sure where the script will be executed from, we can't be sure the credentials.json file will be next to it.
+Let's explain:  
+* `/srv/homeassistant/bin/python3` is the python path, I use virtual env to run HA so here I use the same path.    
+* Absolute path to the script
+* Script mode (`-m`)  
+* Absolute path of `credentials.json`, since we can't know for sure where the script will be executed from, we can't be sure credentials.json file will be next to it, hence, mentioning the path.
 
 Notice:
-For `command_state` HomeAssistant compares the application return code.  
+For `command_state`, HomeAssistant checks the application return code.  
 0 means the switch should be ON and 1 means OFF.  
 This is obviously reflected in the script and 0 will be returned when Switcher is ON, otherwise, 1.
