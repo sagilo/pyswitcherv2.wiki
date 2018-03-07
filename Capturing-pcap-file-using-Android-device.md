@@ -13,11 +13,11 @@ The recording has now started (you can see the stop button on the app top bar)
 4. Go back to Packet Capture app and click the stop button.
 5. Click the last created item (most recent date and time)
 6. You should see a few sessions, look for a session with a few KB sent to port 9090:
-![](https://github.com/sagilo/pyswitcherv2/blob/master/images/create_pcap_tutorial/select_session3.png.png?raw=true)
+![](https://github.com/sagilo/pyswitcherv2/blob/master/images/create_pcap_tutorial/select_session3.png?raw=true)
 To make sure you have the right session, look for 'ISRAEL' or something similar in the first or second packet
 7. Click the menu button and save as pcap file
 ![](https://github.com/sagilo/pyswitcherv2/blob/master/images/create_pcap_tutorial/save_pcap2.png)
-8. Copy the pcap file next to the script
+8. Copy the pcap file to the same directory as the script
 9. Run the script with `-m parse_pcap_file -f file_name.pcap`
 10. If you followed all the steps you should now see your device id, phone id and device pass, `credentials.json` was also updated with the values
 11. You should now update `credentials.json` with the Switcher local IP and you are good to go.
