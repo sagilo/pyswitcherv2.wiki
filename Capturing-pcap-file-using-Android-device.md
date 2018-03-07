@@ -16,7 +16,7 @@ The recording has now started (you can see the stop button on the app top bar)
 ![](https://github.com/sagilo/pyswitcherv2/blob/master/images/create_pcap_tutorial/select_session4.png?raw=true)
 To make sure you have the right session, look for 'ISRAEL' or something similar in the first or second packet
 7. Click the menu button and save as pcap file
-![](https://github.com/sagilo/pyswitcherv2/blob/master/images/create_pcap_tutorial/save_pcap3.png)
+![](https://github.com/sagilo/pyswitcherv2/blob/master/images/create_pcap_tutorial/save_pcap4.png)
 8. Copy the pcap file to the same directory as the script
 9. Run the script with `-m parse_pcap_file -f file_name.pcap`
 10. If you followed all the steps you should now see your device id, phone id and device pass, `credentials.json` was also updated with the values
