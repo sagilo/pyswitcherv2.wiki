@@ -14,6 +14,6 @@
 ![Local device](https://github.com/sagilo/pyswitcherv2/blob/master/images/find_local_ip_tutorial/device_list_local_tag.png?raw=true)
 * Select the Switcher device and turn it ON, wait a few seconds and turn if OFF
 * Open Packet Capture app, click the top most session (should have the time of a few seconds back from now)
-* The Switcher local IP should be mentioned in one of the sessions, it's usually 192.168.x.x or 10.0.x.x
+* The Switcher local IP should be mentioned in one of the sessions, it's usually 192.168.x.x or 10.0.x.x  
 ![Local IP in sessions list](https://github.com/sagilo/pyswitcherv2/blob/master/images/find_local_ip_tutorial/local_ip_sessions_list.png?raw=true)
 * Update 'credentials.json' file with the local IP you have found (without the ':9957')
