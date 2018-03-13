@@ -1,3 +1,5 @@
+## Basic
+
 We will use '[command line switch](https://home-assistant.io/components/switch.command_line/)'
 
 Here is a switch example:
