@@ -28,7 +28,7 @@ This is obviously reflected in the script and 0 will be returned when Switcher i
 ## Advanced
 It's also possible to create a Switcher group with more options
 
-![Switcher group](https://github.com/sagilo/pyswitcherv2/blob/master/images/configure_ha_tutorial/switcher_group_ha.png?raw=true)
+![Switcher group](https://github.com/sagilo/pyswitcherv2/blob/master/.github/images/configure_ha_tutorial/switcher_group_ha.png?raw=true)
 
 #### First we will configure `input_number`:
 ```
