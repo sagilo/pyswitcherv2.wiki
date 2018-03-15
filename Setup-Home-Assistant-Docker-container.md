@@ -1,4 +1,4 @@
-## To use Docker container of Home Assistant we need to setup the container
+## To use a Docker container of Home Assistant with the script
 
 ### After you made all the steps for [Setup Switcher Script](https://github.com/sagilo/pyswitcherv2/blob/master/README.md) script, you can continue
 
