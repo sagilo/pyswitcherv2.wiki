@@ -1,8 +1,8 @@
-## To use a Docker container of Home Assistant with the script
+## Using the package in Home Assistant Docker container
 
-### After you made all the steps for [Setup Switcher Script](https://github.com/sagilo/pyswitcherv2/blob/master/README.md) script, you can continue
+Make sure the package is [installed and configured](https://github.com/sagilo/pyswitcherv2/blob/master/README.md) properly
 
-First, let's create Home Assistant container
+Creating Home Assistant container
 ```
 docker run --name=Home-Assistant -d \
 	--env="TZ=Asia/Jerusalem" \
@@ -12,23 +12,22 @@ docker run --name=Home-Assistant -d \
 	--detach=true -t \
 	homeassistant/home-assistant:latest
 ```
-* notice for the path `/path/to/your/config` that you need to define the config folder
+* notice the path `/path/to/your/config` which should be set according to your config directory
 
-1. Go to your path `/path/to/your/config` in create a new folder in there that will be called `custom_components` and in side create another for the script `switcher`.
+1. Go to your config folder and create a new directory named `custom_components`, in it, create a new directory named `switcher`.
+So now you should have `/path/to/your/config/custom_components/switcher`
 
-2. Copy the script files including your defined `credentials.json` that you made in the [Setup Switcher Script](https://github.com/sagilo/pyswitcherv2/blob/master/README.md) into the path `/path/to/your/config/custom_components/switcher`.
+2. Copy the package files including your defined `credentials.json` to new created `Switcher` directory.
 
-3. Get into the container to check that everything is ok
+3. Connect to the container and make sure no errors comes up
    ```
    sudo docker exec -i -t Home-Assistant /bin/bash
    ```
-4. And run the command within the container  
+4. Run a command within the container
    ```
    /path/to/your/config/custom_components/switcher/switcher.py -m get_state 
    ```
-5. If everything goes alright than continue to [Using Switcher in HomeAssistant](https://github.com/sagilo/pyswitcherv2/wiki/Using-Switcher-in-HomeAssistant) Guide.  
-Just make sure that you're using your path in the commands `/path/to/your/config/custom_components/switcher`
+5. If everything is OK, configure [Switcher in HomeAssistant](https://github.com/sagilo/pyswitcherv2/wiki/Using-Switcher-in-HomeAssistant)
+Make sure the commands are using the docker config path `/path/to/your/config/custom_components/switcher`
 
-
-
-For any other issues please open an issue task
+If you run into any issues, please submit an issue.
