@@ -1,5 +1,3 @@
-## Using the package in Home Assistant Docker container
-
 Make sure the package is [installed and configured](https://github.com/sagilo/pyswitcherv2/blob/master/README.md) properly
 
 Creating Home Assistant container
