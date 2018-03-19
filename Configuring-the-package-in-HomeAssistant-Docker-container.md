@@ -15,16 +15,17 @@ Make sure the package is [installed and configured](https://github.com/sagilo/py
 	```
 * notice the path `/path/to/your/config` which should be set according to your config directory
 
-2. Go to your config directory and create a new directory named `custom_components`, in it, create a new directory named `switcher`, should be something like `/path/to/your/config/custom_components/switcher`
+3. Go to your config directory and create a new directory named `custom_components`, in it, create a new directory named `switcher`, should be something like `/path/to/your/config/custom_components/switch`
 
-3. Copy the package files including your configured `credentials.json` to newly created `Switcher` directory.
+4. Copy the component file [switcher2.py](https://github.com/sagilo/pyswitcherv2/blob/master/homeassistant-component/switcher2.py) to newly created `Switch` directory.
 
-4. Test: Connect to the container  
+5. Test: Connect to the container  
 `sudo docker exec -i -t Home-Assistant /bin/bash`
-5. Test: Run a command within the container  
-`/path/to/your/config/custom_components/switcher/switcher.py -m get_state`
-6. If no errors comes up, configure [Switcher in HomeAssistant](https://github.com/sagilo/pyswitcherv2/wiki/Using-Switcher-in-HomeAssistant)
-Remember to use the docker config path when configuring the commands  
-`/path/to/your/config/custom_components/switcher`
+6. Install the script through `pip`  
+`sudo pip install pyswitcherv2`
+7. Follow that guide to get to configuration [Capturing pcap](https://github.com/sagilo/pyswitcherv2/wiki/Capturing-pcap-file-using-Android-device) (Put your pcap file in a temp folder in the container)
+8. Test: Run a command within the container  
+`pyswitcherv2 -m get_state`
+9. If no errors comes up, configure [Switcher in HomeAssistant](https://github.com/sagilo/pyswitcherv2/wiki/Using-Switcher-in-HomeAssistant)
 
 If you run into any issues, please submit an issue.
