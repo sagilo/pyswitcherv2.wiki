@@ -3,7 +3,7 @@ The script requires 4 parameters in order to function.
 
 **Requirements:**
 * Android device, connected to Switcher within the same network
-* [Packet Capture](https://play.google.com/store/apps/details?id=app.greyshirts.sslcapture&hl=en) app
+* [tPacketCapture](https://play.google.com/store/apps/details?id=jp.co.taosoftware.android.packetcapture&hl=en) ~~[Packet Capture](https://play.google.com/store/apps/details?id=app.greyshirts.sslcapture&hl=en)~~ app
 * `pypcapfile` package for python (`pip install pypcapfile`)
 
 Once you got all of the above, **follow the instructions below**:
